@@ -38,7 +38,7 @@
     {
       "name": "similarity_reference",
       "status": "stored",
-      "dataset_role": "reference-set",
+      "dataset_role": "search-library",
       "dataset": "AIbiotics merged_cleaned_dataset.csv (133 compounds), commit 153e013",
       "file": "data/similarity_reference.csv",
       "n_rows": 133,
